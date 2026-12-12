@@ -1,0 +1,1 @@
+# WizardScan SAFE - Monitoring Only\n\n- api_holder kabhi login nahi hota\n- 9 work accounts sirf monitoring karte hain, fake views nahi\n- Bot: /start -> Channel Mode / Single Post Mode\n\n## Contabo\n```bash\ncd wizardscan\npip3 install -r requirements.txt\npython3 login.py\npython3 main.py\n# dusri terminal me:\npython3 bot.py\n```\n

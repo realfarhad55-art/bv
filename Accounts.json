@@ -1,0 +1,73 @@
+[
+  {
+    "session": "api_holder",
+    "api_id": 123456,
+    "api_hash": "DUSRE_ACCOUNT_KA_API_HASH_YAHAN",
+    "proxy": null,
+    "use_for_work": false,
+    "note": "Sirf api ki pehchan ke liye. Is se kabhi login nahi hoga, is liye safe hai."
+  },
+  {
+    "session": "acc1",
+    "api_id": 123456,
+    "api_hash": "DUSRE_ACCOUNT_KA_API_HASH_YAHAN",
+    "proxy": null,
+    "use_for_work": true
+  },
+  {
+    "session": "acc2",
+    "api_id": 123456,
+    "api_hash": "DUSRE_ACCOUNT_KA_API_HASH_YAHAN",
+    "proxy": null,
+    "use_for_work": true
+  },
+  {
+    "session": "acc3",
+    "api_id": 123456,
+    "api_hash": "DUSRE_ACCOUNT_KA_API_HASH_YAHAN",
+    "proxy": null,
+    "use_for_work": true
+  },
+  {
+    "session": "acc4",
+    "api_id": 123456,
+    "api_hash": "DUSRE_ACCOUNT_KA_API_HASH_YAHAN",
+    "proxy": null,
+    "use_for_work": true
+  },
+  {
+    "session": "acc5",
+    "api_id": 123456,
+    "api_hash": "DUSRE_ACCOUNT_KA_API_HASH_YAHAN",
+    "proxy": null,
+    "use_for_work": true
+  },
+  {
+    "session": "acc6",
+    "api_id": 123456,
+    "api_hash": "DUSRE_ACCOUNT_KA_API_HASH_YAHAN",
+    "proxy": null,
+    "use_for_work": true
+  },
+  {
+    "session": "acc7",
+    "api_id": 123456,
+    "api_hash": "DUSRE_ACCOUNT_KA_API_HASH_YAHAN",
+    "proxy": null,
+    "use_for_work": true
+  },
+  {
+    "session": "acc8",
+    "api_id": 123456,
+    "api_hash": "DUSRE_ACCOUNT_KA_API_HASH_YAHAN",
+    "proxy": null,
+    "use_for_work": true
+  },
+  {
+    "session": "acc9",
+    "api_id": 123456,
+    "api_hash": "DUSRE_ACCOUNT_KA_API_HASH_YAHAN",
+    "proxy": null,
+    "use_for_work": true
+  }
+]
