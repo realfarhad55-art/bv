@@ -1,0 +1,7 @@
+*.session
+*.session-journal
+accounts.json
+target_channel.txt
+target_post.txt
+__pycache__/
+.env
