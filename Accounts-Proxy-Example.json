@@ -1,0 +1,22 @@
+[
+  {
+    "session": "acc1",
+    "api_id": 11111,
+    "api_hash": "HASH1",
+    "proxy": [
+      "socks5",
+      "127.0.0.1",
+      1080
+    ]
+  },
+  {
+    "session": "acc2",
+    "api_id": 22222,
+    "api_hash": "HASH2",
+    "proxy": [
+      "socks5",
+      "127.0.0.1",
+      1081
+    ]
+  }
+]
